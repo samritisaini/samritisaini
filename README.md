@@ -42,7 +42,7 @@
 
 ## 📫 Connect With Me
 📧 Smariti163@gmail.com  
-🔗 LinkedIn: (Add your link)
+🔗 LinkedIn:linkedin.com/in/smaritisaini163
 
 ---
 
